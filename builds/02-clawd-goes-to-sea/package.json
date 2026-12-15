@@ -10,7 +10,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "p5": "^2.3.4",
+    "p5": "^2.4.0",
     "p5.brush": "^2.2.3",
     "puppeteer-core": "^25.16.0"
   }
